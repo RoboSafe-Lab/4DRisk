@@ -1,7 +1,7 @@
 # 4DRisk — Project Page
 
-Project page for **4D Risk Assessment for Anticipated Safety Evaluation of Autonomous
-Vehicle Behaviors**.
+Project page for **4D Risk Fields for Predictive Safety Assessment of Candidate
+Autonomous Vehicle Behaviors**.
 
 Live at <https://robosafe-lab.github.io/4DRisk/>.
 Method code: <https://github.com/RoboSafe-Lab/Riskfield>.
