@@ -196,38 +196,38 @@ footer a{color:var(--ink)}
   <div class="wrap reveal">
     <span class="eyebrow">Animations</span>
     <h2 class="title">The field, <span class="accent">in motion</span>.</h2>
-    <p class="note">From one observed frame, the model forecasts a horizon of risk that plays forward as the agents advance. Ego in <span style="color:#0a9fb0;font-weight:600">cyan</span>; all surrounding agents in <span style="color:#e07a16;font-weight:600">orange</span>; the inferno heat is the expected collision energy in joules on a shared logarithmic scale.</p>
+    <p class="note">Each video plays six forecasts of 50 steps, renewed every 5 steps as the vehicles advance on their recorded paths, with the final models and the settings of the paper figures. Ego in <span style="color:#0a9fb0;font-weight:600">cyan</span> and the surrounding vehicles in <span style="color:#e07a16;font-weight:600">orange</span>, with their predicted occupancy while a forecast plays. The inferno heat is the expected collision energy per cell on the shared logarithmic scale from 1 to 10,000&#8202;J.</p>
     <div class="grid-vid" style="margin-top:24px">
       <div class="vid"><span class="tag">InD · intersection</span>
         <video autoplay loop muted playsinline controls preload="metadata">
           <source src="static/videos/ind_conflict.mp4" type="video/mp4" />
         </video>
-        <div class="cap"><b>Crossing conflict.</b> Ego turning into a crossing agent; risk grows along the forecast.</div></div>
+        <div class="cap"><b>Scene A of the paper.</b> A bus approaching a stopped bus. The low closing speed and the large reduced mass give a peak of 1,110&#8202;J per cell about 1&#8202;s ahead.</div></div>
       <div class="vid"><span class="tag">InD · intersection</span>
         <video autoplay loop muted playsinline controls preload="metadata">
           <source src="static/videos/ind_conflict2.mp4" type="video/mp4" />
         </video>
-        <div class="cap"><b>Near-head-on.</b> Two vehicles meet almost head-on; the high closing speed drives a sharp energy peak at the forecast meeting point.</div></div>
+        <div class="cap"><b>Scene B of the paper.</b> A near head-on meeting of two cars at a closing speed of 10.9&#8202;m/s, with a peak of 1,002&#8202;J per cell at the forecast meeting point.</div></div>
       <div class="vid"><span class="tag">AD4CHE · highway</span>
         <video autoplay loop muted playsinline controls preload="metadata">
           <source src="static/videos/ad4che_site17.mp4" type="video/mp4" />
         </video>
-        <div class="cap"><b>Closing on a queue.</b> Congested stop-and-go traffic with low closing speeds.</div></div>
+        <div class="cap"><b>Scene (a) of the paper.</b> A truck approaching a slower truck from behind in congested traffic, closing at 8.6&#8202;m/s.</div></div>
       <div class="vid"><span class="tag">AD4CHE · highway</span>
         <video autoplay loop muted playsinline controls preload="metadata">
           <source src="static/videos/ad4che_site15.mp4" type="video/mp4" />
         </video>
-        <div class="cap"><b>Merging onto traffic.</b> Ego merging toward near-stationary vehicles; risk stays elevated as the gap closes.</div></div>
+        <div class="cap"><b>Scene (b) of the paper.</b> A truck approaching a slower car from behind, closing at 6.3&#8202;m/s. The car would take almost 90% of the closing speed as its velocity change.</div></div>
       <div class="vid"><span class="tag">rounD · roundabout</span>
         <video autoplay loop muted playsinline controls preload="metadata">
           <source src="static/videos/round_conflict.mp4" type="video/mp4" />
         </video>
-        <div class="cap"><b>Roundabout.</b> The same method with a separate model pair trained on rounD.</div></div>
+        <div class="cap"><b>Entering the roundabout.</b> The test conflict with the highest energy score on rounD, with a peak of 148&#8202;J per cell about 2&#8202;s into the first forecast.</div></div>
       <div class="vid"><span class="tag">rounD · roundabout</span>
         <video autoplay loop muted playsinline controls preload="metadata">
           <source src="static/videos/round_conflict2.mp4" type="video/mp4" />
         </video>
-        <div class="cap"><b>Busy roundabout.</b> An entering ego meets circulating traffic; the field concentrates risk where its predicted path crosses a circulating vehicle.</div></div>
+        <div class="cap"><b>Circulating in busy traffic.</b> A circulating ego among entering and exiting vehicles, where the risk builds toward the end of the forecast horizon.</div></div>
     </div>
 
     <div style="margin-top:46px">
